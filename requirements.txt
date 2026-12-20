@@ -1,0 +1,10 @@
+Pillow
+psutil
+hachoir
+tgcrypto
+kurigram
+motor
+aiofiles
+dnspython
+ffmpeg
+asyncio

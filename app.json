@@ -1,0 +1,67 @@
+{
+  "name": "UltronEncoderBot",
+  "description": "Telegram's best Video Encoder Bot",
+  "logo": "https://telegra.ph/file/0e369e097843b0dc4b771.jpg",
+  "keywords": [
+    "telegram",
+    "best",
+    "video",
+    "Encoder",
+    "bot"
+  ],
+  "success_url": "https://t.me/linux_repo",
+  "website": "https://t.me/Discovery_Updates",
+  "repository": "https://github.com/itzmadara/Probot1080p",
+  "env": {
+    "ENV": {
+      "description": "Setting this to ANYTHING will enable VARs when in ENV mode",
+      "value": "ANYTHING"
+    },
+    "SESSION_NAME": {
+      "description": "Keep this default",
+      "value": "UltronEncoderBot",
+      "required": true
+    },
+    "TG_BOT_TOKEN": {
+      "description": "Your bot token, as a string. Get this from @BotFather",
+      "value": "6944591864:AAGIjpr0_oOiwlAjnBquteDu17ZlcAH-_mc",
+      "required": true
+    },
+    "APP_ID": {
+      "description": "Get this value from https://my.telegram.org",
+      "value": "23132284",
+      "required": true
+    },
+    "API_HASH": {
+      "description": "Get this value from https://my.telegram.org",
+      "value": "ecb93f8be7cbb1b2f4e647a8b6dacd30",
+      "required": true
+    },
+    "BOT_USERNAME": {
+      "description": "Your Bot Username. Without `@` before Username!",
+      "value": "Shenhe_Encode_Bot",
+      "required": true
+    },
+    "DB_NAME": {
+      "description": "Database Name",
+      "value": "Madara2",
+      "required": true
+    },
+    "DB_URL": {
+      "description": "Database Url",
+      "value": "mongodb+srv://Madara2:Madara2@cluster0.oshuezb.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0",
+      "required": true
+    },
+    "LOG_CHANNEL": {
+      "description": "Your Bot's Log Channel's Username. For Help ask in @linux_repo",
+      "value": "-1002069026223",
+      "required": true
+    },
+    "AUTH_USERS": {
+      "description": "Allow only pre-defined users to use this bot as Sudo User. Separate with Space. Just for using Admin Commands.",
+      "value": "1645068158 -4190252193",
+      "required": true
+    }
+  },
+  "stack": "container"
+}
