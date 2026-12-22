@@ -142,12 +142,12 @@ async def convert_video(video_file, output_directory, total_time, bot, message, 
     # ─────────────────────────────────────
     user_meta = await get_user_metadata(user_id)
 
-    default_title = "Encoded By Anime Station"
-    default_artist = "Anime Station"
-    default_author = "Anime Station"
-    default_video = "Anime Station"
-    default_audio = "Anime Station"
-    default_subtitle = "Anime Station"
+    default_title = "Encoded By Anime Empire"
+    default_artist = "Anime Empire"
+    default_author = "Anime Empire"
+    default_video = "Anime Empire"
+    default_audio = "Anime Empire"
+    default_subtitle = "Anime Empire"
 
     meta_title = user_meta.get("title") or default_title
     meta_artist = user_meta.get("artist") or default_artist
