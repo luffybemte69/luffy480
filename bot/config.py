@@ -7,10 +7,10 @@ class Config(object):
     APP_ID = int(get_config("APP_ID", "38602186"))
     API_HASH = get_config("API_HASH", "530cd365685187e66447abd551e6b368")
     LOG_CHANNEL = get_config("LOG_CHANNEL", "-1003227161523")
-    dump_raw = get_config("DUMP_CHANNEL", "-1003810958323")
+    dump_raw = get_config("DUMP_CHANNEL", "-1006054227877")
     DUMP_CHANNEL = int(dump_raw) if dump_raw else None
     MONGO_URI = get_config("MONGO_URI", "mongodb+srv://sanjidatabase1:gVAwPdFxubJXFojI@sanji.mndbd00.mongodb.net/?retryWrites=true&w=majority&appName=Sanji")
-    DB_NAME = get_config("DB_NAME", "NewEnc")
+    DB_NAME = get_config("DB_NAME", "luffyEnc")
 
     UPDATES_CHANNEL = get_config("UPDATES_CHANNEL", None) # Without `@` LOL
      # Get these values from my.telegram.org
